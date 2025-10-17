@@ -8,29 +8,43 @@ Regarding the dark mode, some icons and links were originally black, so I had to
 Despite these challenges, this project was really helpful since I improved my understanding of responsive design, CSS structure, and CSS elements, and CSS properties, as well as accessibility. This project helped me become more confident in building modern and responsive websites.
 
 2. Du svarar på dessa frågor (max 1000 ord):
+
 Vad är HTML och dess roll inom frontend? Vad menas med semantiskt HTML?
 
 HTML står för HyperText Markup Language. Det är grunden i alla webbsidor och det används för att strukturera innehållet.
-Semantisk HTML betyder att man använder rätt taggar för rätt innehåll. Det gör koden lättare att förstå.
+Semantisk HTML betyder att man använder rätt taggar för rätt innehåll. Det gör koden lättare att förstå både för utvecklare, webbläsare och hjälpmedel som skärmläsare.
+Det förbättrar också tillgänglighet och SEO (sökmotoroptimering), eftersom sökmotorer lättare kan tolka innehållet.
+
 
 Vad är CSS och dess roll inom frontend?
 
-CSS står för Cascading Style Sheets. Vi användar det för att styla webbsidor. Det hjälper med hur innehållet ska se ut.
+CSS står för Cascading Style Sheets. Vi använder det för att styla webbsidor. Det hjälper med hur innehållet ska se ut.
 Vi använder det för att utveckla snygga, moderna och responsiva webbsidor. För att få bra användarupplevelse på mobil och dator. Och för att utveckla enhetlig design på hela webbplatsen.
+Med CSS kan man också skapa animationer, övergångar och visuella effekter som förbättrar interaktionen och användarupplevelsen.
 
 Vad menas med responsiv design sant med vilka metoder man kan utveckla responsiva sidor?
 
 Responsiv design betyder att en webbplats anpassar sig automatiskt till olika skärmstorlekar, till exempel mobil, tablet och dator.
 Några metoder för att utveckla responsiva sidor:
-Mobile first
+
+Mobile first:
+
 Du börjar designa för mobil först (den minsta skärmen), och sedan anpassar du layouten för större skärmar med @media queries.
-CSS Flexbox
+
+CSS Flexbox:
+
 Flexbox används för att skapa flexibla och centrerade layouter som automatiskt anpassar sig till olika skärmar.
-CSS Grid
+
+CSS Grid:
+
 Grid gör det enkelt att skapa avancerade layouter som justeras efter skärmstorlek.
-Procent, em och rem istället för px
+
+Procent, em och rem istället för px:
+
 Använd relativa måttenheter för att text och element ska skalas naturligt.
-Responsiva bilder
+
+Responsiva bilder:
+
 Använd max-width: 100%; så att bilder inte blir större än sin container.
 
 Beskriv några konkreta tekniker enligt WCAG som kan förbättra en webbplats tillgänglighet.
@@ -54,3 +68,4 @@ Alla formulärfält ska ha etiketter (label) som beskriver vad användaren ska s
 Redogör för några av de viktigaste UX/UI-principerna inom frontend?
 
 De viktigaste UX/UI-principerna inom frontend handlar om att skapa en positiv användarupplevelse. Genom att prioritera responsiv design, enkel och intuitiv navigation, snabba laddningstider, tillgänglighet och konsekvent design, bygger man webbplatser som känns både användarvänliga och professionella.
+Det är också viktigt med visuell återkoppling (t.ex. knappar som ändras när man hovrar), tydlig visuell hierarki som vägleder användarens uppmärksamhet och att användaren alltid förstår var hen befinner sig på webbplatsen.
