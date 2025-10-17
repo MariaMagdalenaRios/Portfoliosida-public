@@ -69,3 +69,8 @@ Redogör för några av de viktigaste UX/UI-principerna inom frontend?
 
 De viktigaste UX/UI-principerna inom frontend handlar om att skapa en positiv användarupplevelse. Genom att prioritera responsiv design, enkel och intuitiv navigation, snabba laddningstider, tillgänglighet och konsekvent design, bygger man webbplatser som känns både användarvänliga och professionella.
 Det är också viktigt med visuell återkoppling (t.ex. knappar som ändras när man hovrar), tydlig visuell hierarki som vägleder användarens uppmärksamhet och att användaren alltid förstår var hen befinner sig på webbplatsen.
+
+## Figma design: 
+https://www.figma.com/design/aptGCIHNlDfEMwmW2E859e/My-portfolio?node-id=0-1&p=f&t=VGpHb5SqfUbuXWyE-0
+## Netlify link:
+https://portfoliosida-designskiss-maria.netlify.app/
